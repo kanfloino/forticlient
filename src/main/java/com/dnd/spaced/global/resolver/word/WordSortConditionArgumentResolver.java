@@ -13,7 +13,7 @@ import org.springframework.web.method.support.ModelAndViewContainer;
 @Component
 public class WordSortConditionArgumentResolver implements HandlerMethodArgumentResolver {
 
-    private static final int IGNORED_PAGE = -1;
+    private static final int IGNORED_PAGE = 0;
     private static final int DEFAULT_SIZE = 15;
     private static final String DEFAULT_SORT_BY = "name";
     private static final Direction DEFAULT_DIRECTION = Direction.ASC;
